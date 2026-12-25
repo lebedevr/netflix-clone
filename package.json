@@ -14,14 +14,18 @@
     "@types/node": "18.19.130",
     "@types/react": "18.3.33",
     "@types/react-dom": "18.3.7",
+    "axios": "^1.23.0",
+    "bcrypt": "^6.0.0",
     "eslint": "8.57.1",
     "eslint-config-next": "13.1.6",
     "next": "13.1.6",
+    "next-auth": "^4.24.15",
     "react": "18.2.0",
     "react-dom": "18.2.0",
     "typescript": "4.9.5"
   },
   "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
     "autoprefixer": "^10.7.1",
     "postcss": "^8.5.35",
     "prisma": "^4.16.2",
