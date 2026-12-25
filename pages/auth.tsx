@@ -1,5 +1,5 @@
 import { useCallback, useState } from "react";
-import Input from "@/components/input";
+import Input from "@/components/Input";
 
 const Auth = () => {
     const [email, setEmail] = useState('');
